@@ -34,4 +34,4 @@ You can use parameters in config file to specify sources and outputs.
 
 Gaulois-pipe uses [xmlresolver](./dependencies.html) [http://xmlresolver.org](http://xmlresolver.org) to resolve URIs. The legacy method to map URI via System properties is now abandoned, and catalogs must be used instead. **There is no backward compatibility**.
 
-Gaulois-pipe also uses [cp-protocol](./dependencies.html), which is a protocol implementation to load resources from classpath. Hence, if you have an XSL in src/main/xsl/my/package/my-xsl.xsl, you may specify it via cp:/my/package/my-xsl.xsl
+Gaulois-pipe also uses [cp-protocol](./dependencies.html), which is a protocol implementation to load resources from classpath. Hence, if you have an XSL in `src/main/xsl/my/package/my-xsl.xsl`, you may specify it via `cp:/my/package/my-xsl.xsl`
